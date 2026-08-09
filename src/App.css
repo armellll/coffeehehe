@@ -74,10 +74,44 @@ padding: 14px 32px;
   cursor: pointer;
   border-radius: 50px;
   padding: 14px 32px;
+  display: inline-block;
+  text-decoration: none;
 }
 
 .secondary-btn:hover {
   background-color: rgba(255, 255, 255, 0.1);
+}
+
+.discover-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.visit-btn {
+  background: transparent;
+  border: 1px solid #C59D5F;
+  color: #F7E7CE;
+}
+
+.visit-btn:hover {
+  background: #8B5E3C;
+  color: white;
+}
+
+.about-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .about-buttons {
+    justify-content: center;
+  }
 }
 
 .info {
@@ -152,6 +186,24 @@ padding: 14px 32px;
 
 .discover-btn:hover {
   background: #A06E46;
+}
+
+.discover-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.visit-btn {
+  background: transparent;
+  border: 1px solid #C59D5F;
+  color: #F7E7CE;
+}
+
+.visit-btn:hover {
+  background: #8B5E3C;
+  color: white;
 }
 
 /* Gallery Section */

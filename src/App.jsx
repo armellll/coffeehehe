@@ -20,9 +20,9 @@ function App() {
 
         <div className="buttons">
           <button className="primary-btn" onClick={() => setShowMenu(true)}>View Menu</button>
-          <button className="secondary-btn" href="tel: +639985458598">
+          <a className="secondary-btn" href="tel: +639985458598">
             Call
-          </button>
+          </a>
         </div>
 
         <div className="info">
@@ -42,21 +42,34 @@ function App() {
           </div>
         </div>
           <div className="advertisement">
-          <h2>☕ Start Your Day Right</h2>
+            <h2>☕ Start Your Day Right</h2>
 
-          <p>
-            Enjoy handcrafted coffee and freshly baked pastries
-            made with premium ingredients in a warm, cozy atmosphere.
-          </p>
+            <p>
+              Enjoy handcrafted coffee and freshly baked pastries
+              made with premium ingredients in a warm, cozy atmosphere.
+            </p>
 
-          <a
-          href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="discover-btn"
-          >
-            Come Visit
-          </a>
+            <div className="discover-buttons">
+              <a
+                href="https://www.foodpanda.ph/restaurant/dndt/cherub-cafe"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="discover-btn"
+              >
+                Order Online
+              </a>
+
+              <a
+              href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="discover-btn"
+              >
+                Come Visit
+              </a>
+            </div>
+
+            
         </div>
       </div>
     </div>

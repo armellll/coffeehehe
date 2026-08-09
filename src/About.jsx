@@ -28,14 +28,25 @@ function About() {
             favorite drink, we're happy to have you here.
           </p>
 
-          <a
-            href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="about-btn"
-          >
-            Visit Cherub Cafe
-          </a>
+          <div className="about-buttons">
+            <a
+              href="https://www.foodpanda.ph/restaurant/dndt/cherub-cafe"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-btn"
+            >
+              Order Online
+            </a>
+
+            <a
+              href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-btn about-location-btn"
+            >
+              Find Us
+            </a>
+          </div>
         </div>
 
       </div>
