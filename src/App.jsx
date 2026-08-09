@@ -5,6 +5,7 @@ import Gallery from './Gallery';
 import Menu from "./Menu";
 import Footer from "./Footer";
 import WhyVisitUs from "./WhyVisitUs";
+import About from "./About";
 
 function App() {
   const [showMenu, setShowMenu] = useState(false);
@@ -59,9 +60,10 @@ function App() {
         </div>
       </div>
     </div>
-    
+
     <Gallery />
     <WhyVisitUs />
+    <About />
     {showMenu && (
         <Menu onClose={() => setShowMenu(false)} />
       )}
