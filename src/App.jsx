@@ -13,12 +13,14 @@ function App() {
     <>
     <div className="app">
       <div className="overlay">
-        <h1>My Coffee Shop</h1>
+        <h1>Cherub Cafe</h1>
         <p>Fresh coffee. Fresh moments.</p>
 
         <div className="buttons">
           <button className="primary-btn" onClick={() => setShowMenu(true)}>View Menu</button>
-          <button className="secondary-btn">Call</button>
+          <button className="secondary-btn" href="tel: +639985458598">
+            Call
+          </button>
         </div>
 
         <div className="info">
@@ -46,7 +48,7 @@ function App() {
           </p>
 
           <a
-          href="https://www.google.com/maps"
+          href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7"
           target="_blank"
           rel="noopener noreferrer"
           className="discover-btn"

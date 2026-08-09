@@ -7,23 +7,23 @@ function Footer() {
       <div className="footer-content">
 
         <div className="footer-brand">
-          <h2>My Coffee Shop</h2>
+          <h2>Cherub Cafe</h2>
           <p>Fresh coffee. Fresh moments.</p>
         </div>
 
         <div className="footer-info">
 
           <div className="footer-item">
-            <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer" className="footer-link">
+            <a href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7" target="_blank" rel="noopener noreferrer" className="footer-link">
               <FaMapMarkerAlt />
-              <span>Your Address Here</span>
+              <span>PHASE 3D, PUROK, Lot18, block 3 National Housing Authority Ave, Antipolo, 1870 Rizal</span>
             </a>
           </div>
 
           <div className="footer-item">
-            <a href="tel:+1234567890" className="footer-link">
+            <a href="tel:+639985458598" className="footer-link">
                 <FaPhone />
-                <span>Your Phone Number</span>
+                <span>09985458598</span>
             </a>
             
           </div>
@@ -40,7 +40,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>© 2026 My Coffee Shop. All rights reserved.</p>
+        <p>© 2026 Cherub Cafe. All rights reserved.</p>
       </div>
 
     </footer>

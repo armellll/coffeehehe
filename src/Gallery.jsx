@@ -1,28 +1,65 @@
-import cafeGallery from "./assets/gallery/cafeGallery.jpg";
-import cafeGallery2 from "./assets/gallery/cafeGallery2.jpg";
-import cafeGallery3 from "./assets/gallery/cafeGallery3.jpg";
-import cafeGallery4 from "./assets/gallery/cafeGallery4.jpg";
+import cafeGallery from "./assets/gallery/cherub.jpg";
+import cafeGallery2 from "./assets/gallery/cherub2.jpg";
+import cafeGallery3 from "./assets/gallery/cherub3.jpg";
+import cafeGallery4 from "./assets/gallery/cherub4.jpg";
+
+import { useState } from "react";
 
 function Gallery() {
+
+  const [selectedImage, setSelectedImage] = useState(null);
+
+  const images = [
+    cafeGallery,
+    cafeGallery2,
+    cafeGallery3,
+    cafeGallery4,
+  ];
+
+
   return (
+    <>
     <section className="gallery">
       <div className="gallery-header">
         <p className="gallery-subtitle">OUR SPACE</p>
-        <h2>Moments at My Coffee Shop</h2>
+        <h2>Moments at Cherub Cafe</h2>
         <p>
           A cozy place to enjoy great coffee, good food, and memorable moments.
         </p>
       </div>
 
       <div className="gallery-grid">
-        <img src={cafeGallery} alt="My Coffee Shop interior" />
-        <img src={cafeGallery2} alt="Coffee served at My Coffee Shop" />
-        <img src={cafeGallery3} alt="Cafe food and pastries" />
-        <img src={cafeGallery4} alt="My Coffee Shop atmosphere" />
-        <img src={cafeGallery3} alt="Cafe food and pastries" />
-        <img src={cafeGallery4} alt="My Coffee Shop atmosphere" />
-      </div>
+          {images.map((image, index) => (
+            <img
+              key={index}
+              src={image}
+              alt={`Cherub Cafe ${index + 1}`}
+              onClick={() => setSelectedImage(image)}
+            />
+          ))}
+        </div>
     </section>
+
+    {selectedImage && (
+        <div
+          className="image-modal"
+          onClick={() => setSelectedImage(null)}
+        >
+          <button
+            className="image-close"
+            onClick={() => setSelectedImage(null)}
+          >
+            ×
+          </button>
+
+          <img
+            src={selectedImage}
+            alt="Expanded Cherub Cafe"
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
+    </>
   );
 }
 
