@@ -597,3 +597,110 @@ padding: 14px 32px;
     align-items: flex-start;
   }
 }
+
+/* Why Visit Us Section */
+
+.why-visit {
+  background: #21140e;
+  color: white;
+  padding: 100px 7%;
+}
+
+.why-visit-header {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.why-visit-subtitle {
+  color: #C59D5F;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.why-visit-header h2 {
+  font-family: "Marcellus", serif;
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+  margin-bottom: 15px;
+}
+
+.why-visit-header p {
+  color: #cfc4bd;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.why-visit-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.why-visit-card {
+  background: #2c1b13;
+  border: 1px solid rgba(197, 157, 95, 0.2);
+
+  padding: 40px 30px;
+  border-radius: 12px;
+
+  text-align: center;
+
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.why-visit-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(197, 157, 95, 0.6);
+}
+
+.why-icon {
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(197, 157, 95, 0.12);
+  color: #C59D5F;
+
+  font-size: 1.5rem;
+}
+
+.why-visit-card h3 {
+  font-family: "Marcellus", serif;
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.why-visit-card p {
+  color: #cfc4bd;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .why-visit {
+    padding: 75px 20px;
+  }
+
+  .why-visit-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .why-visit-card {
+    padding: 35px 25px;
+  }
+}

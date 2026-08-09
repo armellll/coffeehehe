@@ -4,6 +4,7 @@ import { FaStar, FaCoffee, FaMapMarkerAlt } from "react-icons/fa";
 import Gallery from './Gallery';
 import Menu from "./Menu";
 import Footer from "./Footer";
+import WhyVisitUs from "./WhyVisitUs";
 
 function App() {
   const [showMenu, setShowMenu] = useState(false);
@@ -58,7 +59,9 @@ function App() {
         </div>
       </div>
     </div>
+    
     <Gallery />
+    <WhyVisitUs />
     {showMenu && (
         <Menu onClose={() => setShowMenu(false)} />
       )}
