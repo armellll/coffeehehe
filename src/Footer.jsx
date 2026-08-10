@@ -40,7 +40,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>© 2026 Cherub Cafe. All rights reserved.</p>
+        <p>Demo Website</p>
       </div>
 
     </footer>

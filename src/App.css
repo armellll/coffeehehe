@@ -112,6 +112,12 @@ padding: 14px 32px;
   .about-buttons {
     justify-content: center;
   }
+
+  .discover-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
 }
 
 .info {
