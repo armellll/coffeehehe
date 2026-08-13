@@ -39,7 +39,7 @@ function About() {
             </a>
 
             <a
-              href="https://maps.app.goo.gl/"
+              href="https://www.google.com/maps/@14.5485327,121.2059122,11.25z?entry=ttu&g_ep=EgoyMDI2MDgxMC4wIKXMDSoASAFQAw%3D%3D"
               target="_blank"
               rel="noopener noreferrer"
               className="about-btn about-location-btn"

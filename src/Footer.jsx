@@ -21,7 +21,7 @@ function Footer() {
           </div>
 
           <div className="footer-item">
-            <a href="tel:+639985458598" className="footer-link">
+            <a href="tel:+12345678901" className="footer-link">
                 <FaPhone />
                 <span>Your Phone Number</span>
             </a>
@@ -29,7 +29,7 @@ function Footer() {
           </div>
 
           <div className="footer-item">
-            <a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener noreferrer" className="footer-link">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" className="footer-link">
             <FaFacebookF />
             <span>Facebook</span>
             </a>
