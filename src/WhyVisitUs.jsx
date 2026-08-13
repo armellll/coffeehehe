@@ -5,7 +5,7 @@ function WhyVisitUs() {
   return (
     <section className="why-visit">
       <div className="why-visit-header">
-        <div className="why-visit-subtitle">THE CHERUB EXPERIENCE</div>
+        <div className="why-visit-subtitle">THE CAFE EXPERIENCE</div>
 
         <h2>Why Visit Us?</h2>
 

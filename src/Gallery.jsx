@@ -1,7 +1,7 @@
-import cafeGallery from "./assets/gallery/cherub.jpg";
-import cafeGallery2 from "./assets/gallery/cherub2.jpg";
-import cafeGallery3 from "./assets/gallery/cherub3.jpg";
-import cafeGallery4 from "./assets/gallery/cherub4.jpg";
+import cafeGallery from "./assets/cafe1.jpg";
+import cafeGallery2 from "./assets/cafe2.jpg";
+import cafeGallery3 from "./assets/cafe3.jpg";
+import cafeGallery4 from "./assets/cafe4.jpg";
 
 import { useState } from "react";
 
@@ -22,7 +22,7 @@ function Gallery() {
     <section className="gallery">
       <div className="gallery-header">
         <p className="gallery-subtitle">OUR SPACE</p>
-        <h2>Moments at Cherub Cafe</h2>
+        <h2>Moments at Sample Cafe</h2>
         <p>
           A cozy place to enjoy great coffee, good food, and memorable moments.
         </p>

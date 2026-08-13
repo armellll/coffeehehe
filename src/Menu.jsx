@@ -110,7 +110,7 @@ function Menu({ onClose }) {
 
         <p className="menu-subtitle">OUR MENU</p>
 
-        <h2>Cherub Cafe</h2>
+        <h2>Coffee Shop Name</h2>
 
         <div className="book">
 

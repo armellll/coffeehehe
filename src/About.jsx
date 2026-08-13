@@ -1,5 +1,5 @@
 
-import cafeAbout from "./assets/gallery/cherub2.jpg";
+import cafeAbout from "./assets/cafe5.jpg";
 
 function About() {
   return (
@@ -15,10 +15,10 @@ function About() {
             GET TO KNOW US
           </div>
 
-          <h2>A Little About Cherub Cafe</h2>
+          <h2>A Little About Our Coffee Shop</h2>
 
           <p>
-            Cherub Cafe is a cozy place where good coffee, delicious food,
+            Sample Cafe is a cozy place where good coffee, delicious food,
             and meaningful moments come together.
           </p>
 
@@ -30,7 +30,7 @@ function About() {
 
           <div className="about-buttons">
             <a
-              href="https://www.foodpanda.ph/restaurant/dndt/cherub-cafe"
+              href="https://www.foodpanda.ph/"
               target="_blank"
               rel="noopener noreferrer"
               className="about-btn"
@@ -39,7 +39,7 @@ function About() {
             </a>
 
             <a
-              href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7"
+              href="https://maps.app.goo.gl/"
               target="_blank"
               rel="noopener noreferrer"
               className="about-btn about-location-btn"

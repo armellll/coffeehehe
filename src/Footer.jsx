@@ -7,7 +7,7 @@ function Footer() {
       <div className="footer-content">
 
         <div className="footer-brand">
-          <h2>Cherub Cafe</h2>
+          <h2>Sample Cafe</h2>
           <p>Fresh coffee. Fresh moments.</p>
         </div>
 
@@ -16,14 +16,14 @@ function Footer() {
           <div className="footer-item">
             <a href="https://maps.app.goo.gl/Hk9jCq86iC8NbU6r7" target="_blank" rel="noopener noreferrer" className="footer-link">
               <FaMapMarkerAlt />
-              <span>PHASE 3D, PUROK, Lot18, block 3 National Housing Authority Ave, Antipolo, 1870 Rizal</span>
+              <span>Sample Address</span>
             </a>
           </div>
 
           <div className="footer-item">
             <a href="tel:+639985458598" className="footer-link">
                 <FaPhone />
-                <span>09985458598</span>
+                <span>Your Phone Number</span>
             </a>
             
           </div>
